@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800&amp;family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-container": "#6b4500",
+                    "outline": "#72796e",
+                    "on-surface": "#191c18",
+                    "on-primary-container": "#9dd090",
+                    "on-primary-fixed-variant": "#23501e",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed": "#ffddb4",
+                    "secondary-container": "#feae2c",
+                    "secondary": "#835500",
+                    "on-surface-variant": "#42493e",
+                    "on-background": "#191c18",
+                    "on-primary": "#ffffff",
+                    "background": "#f9faf2",
+                    "on-primary-fixed": "#002201",
+                    "on-error": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed": "#291800",
+                    "error": "#ba1a1a",
+                    "inverse-surface": "#2e312c",
+                    "primary-fixed-dim": "#a1d494",
+                    "outline-variant": "#c2c9bb",
+                    "tertiary": "#60233e",
+                    "secondary-fixed-dim": "#ffb955",
+                    "on-tertiary-container": "#ffaac8",
+                    "surface-container-lowest": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "surface-container-high": "#e7e9e1",
+                    "primary-fixed": "#bcf0ae",
+                    "tertiary-fixed-dim": "#ffb0cc",
+                    "surface-variant": "#e2e3dc",
+                    "inverse-primary": "#a1d494",
+                    "primary-container": "#2d5a27",
+                    "on-tertiary-fixed-variant": "#71314c",
+                    "surface-container-low": "#f3f4ed",
+                    "surface-container-highest": "#e2e3dc",
+                    "surface": "#f9faf2",
+                    "surface-container": "#edefe7",
+                    "surface-bright": "#f9faf2",
+                    "inverse-on-surface": "#f0f1ea",
+                    "tertiary-container": "#7c3a55",
+                    "on-error-container": "#93000a",
+                    "on-secondary-fixed-variant": "#633f00",
+                    "primary": "#154212",
+                    "surface-tint": "#3b6934",
+                    "surface-dim": "#d9dbd3",
+                    "on-tertiary-fixed": "#3b0520",
+                    "tertiary-fixed": "#ffd9e4"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "margin-desktop": "40px",
+                    "unit": "8px",
+                    "gutter": "24px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "label-bilingual": ["Public Sans"],
+                    "body-sm": ["Public Sans"],
+                    "body-lg": ["Public Sans"],
+                    "headline-sm": ["Work Sans"],
+                    "headline-lg": ["Work Sans"],
+                    "headline-md": ["Work Sans"],
+                    "body-md": ["Public Sans"]
+            },
+            "fontSize": {
+                    "label-bilingual": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-sm": ["22px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "headline-lg": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f9faf2;
+            color: #191c18;
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md">
+<!-- TopNavBar -->
+<header class="bg-[#fdfcf8] dark:bg-zinc-950 font-['Work_Sans'] text-sm font-medium tracking-tight docked full-width top-0 border-b border-[#2D5A27]/10 dark:border-white/10 shadow-sm shadow-[#2D5A27]/5 sticky z-50">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-bold text-[#2D5A27] dark:text-[#4a8a3f] tracking-tighter">SJ Chickens</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-[#2D5A27] transition-colors scale-95 active:scale-90 transition-transform duration-150" href="index.html">Home / முகப்பு</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-[#2D5A27] transition-colors scale-95 active:scale-90 transition-transform duration-150" href="about.html">About / எங்களைப் பற்றி</a>
+<a class="text-[#2D5A27] border-b-2 border-[#2D5A27] pb-1 font-semibold scale-95 active:scale-90 transition-transform duration-150" href="breeds.html">Breeds / ரகங்கள்</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-[#2D5A27] transition-colors scale-95 active:scale-90 transition-transform duration-150" href="bulk_orders.html">Bulk Orders / மொத்த ஆர்டர்</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-[#2D5A27] transition-colors scale-95 active:scale-90 transition-transform duration-150" href="contact.html">Contact / தொடர்பு</a>
+</nav>
+<div class="flex items-center gap-4">
+<span class="text-xs font-semibold px-3 py-1 bg-[#2D5A27]/5 rounded-full text-[#2D5A27]">English | தமிழ்</span>
+<button class="md:hidden p-2 hover:bg-[#2D5A27]/5 rounded-md" id="mobile-menu-button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Mobile Menu -->
+<div class="fixed inset-0 z-40 bg-black/50 hidden md:hidden" id="mobile-menu-overlay"></div>
+<div class="fixed top-0 right-0 h-full w-64 bg-white z-50 transform translate-x-full transition-transform duration-300 md:hidden" id="mobile-menu">
+<div class="flex flex-col p-6 gap-6 pt-20">
+<a class="text-zinc-600 font-medium text-lg border-b border-[#2D5A27]/10 pb-2" href="index.html">Home / முகப்பு</a>
+<a class="text-zinc-600 font-medium text-lg border-b border-[#2D5A27]/10 pb-2" href="about.html">About / எங்களைப் பற்றி</a>
+<a class="text-[#2D5A27] font-semibold text-lg border-b border-[#2D5A27]/10 pb-2" href="breeds.html">Breeds / ரகங்கள்</a>
+<a class="text-zinc-600 font-medium text-lg border-b border-[#2D5A27]/10 pb-2" href="bulk_orders.html">Bulk Orders / மொத்த ஆர்டர்</a>
+<a class="text-zinc-600 font-medium text-lg border-b border-[#2D5A27]/10 pb-2" href="contact.html">Contact / தொடர்பு</a>
+</div>
+<button class="absolute top-6 right-6 p-2 text-zinc-600" id="close-menu-button">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<main class="max-w-7xl mx-auto px-6 py-12 md:py-20">
+<!-- Hero Section -->
+<div class="mb-16 max-w-3xl">
+<h1 class="font-headline-lg text-headline-lg text-primary mb-4">Our Breeds / நமது ரகங்கள்</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                We specialize in healthy, high-yield poultry breeds suited for the Tamil Nadu climate. 
+                <span class="block mt-2 font-medium">தமிழ்நாட்டின் காலநிலைக்கு ஏற்ற ஆரோக்கியமான மற்றும் அதிக மகசூல் தரும் கோழி ரகங்களில் நாங்கள் நிபுணத்துவம் பெற்றுள்ளோம்.</span>
+</p>
+</div>
+<!-- Breeds Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-12">
+<!-- Breed Card 1: Broiler -->
+<div class="group bg-surface-container-low rounded-xl overflow-hidden shadow-[0px_4px_24px_rgba(45,90,39,0.08)] transition-all hover:-translate-y-1">
+<div class="h-64 overflow-hidden">
+<img alt="White Broiler Chicken" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A professional, high-quality photograph of healthy white Broiler chickens in a clean, modern farming environment. The lighting is bright and natural, emphasizing the texture of the white feathers. The scene reflects agricultural excellence with a warm, earthy background palette of greens and soft creams, maintaining a farm-to-fork professional aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRgRXbI7pRwBOCrlW_UCjQRYiBNcnN-jQLZs32kHflrSYSTXBPdE6xGrB8iFuxchqmISgC1Kvl7abdl7kTNxkzZSLCdZlbqnD_Lc_mfAhjRTV_Oxbdz5kWwQPStVjbyIlqtJMK_W_5m-2kqbXxfkQMfNnsdhd7EVcfNFccdHwz9K3TnBGKvOfYodE3YBcZIHXuzF2h0Cj2PLFUvh5g8K3bHDmj7ABF_nfLe-I5wlxBi2KcvB5PZTNmdt-uSFtW9W9Py0fItSDvOA"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h2 class="font-headline-md text-headline-md text-primary">Broiler Chicken</h2>
+<p class="font-label-bilingual text-label-bilingual text-secondary uppercase tracking-wider">பிராய்லர் கோழி</p>
+</div>
+<span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-xs font-bold">High Yield</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                        Optimized for rapid growth and superior meat quality. Ideal for commercial poultry farming with efficient feed conversion.
+                        <span class="block mt-2 font-medium">வேகமான வளர்ச்சி மற்றும் சிறந்த இறைச்சித் தரம். வணிகரீதியான கோழி வளர்ப்பிற்கு ஏற்றது.</span>
+</p>
+<div class="space-y-3 mb-8">
+<div class="flex items-center gap-3 text-on-surface">
+<span class="material-symbols-outlined text-primary" data-icon="trending_up">trending_up</span>
+<span class="text-sm font-semibold">Growth: 1.5 - 2kg in 35-40 days</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface">
+<span class="material-symbols-outlined text-primary" data-icon="scale">scale</span>
+<span class="text-sm font-semibold">Target Weight: 2.2kg+</span>
+</div>
+</div>
+<a class="w-full py-4 bg-secondary-container text-on-secondary-container font-bold rounded-lg flex items-center justify-center gap-2 hover:bg-secondary transition-colors group-hover:shadow-lg" href="https://wa.me/919XXXXX">
+<span class="material-symbols-outlined" data-icon="chat" data-weight="fill" style="font-variation-settings: 'FILL' 1;">chat</span>
+                        WhatsApp Enquiry / வாட்ஸ்அப் விசாரணை
+                    </a>
+</div>
+</div>
+<!-- Breed Card 2: Kadaknath -->
+<div class="group bg-surface-container-low rounded-xl overflow-hidden shadow-[0px_4px_24px_rgba(45,90,39,0.08)] transition-all hover:-translate-y-1">
+<div class="h-64 overflow-hidden">
+<img alt="Black Kadaknath Chicken" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A striking close-up photograph of a pure black Kadaknath chicken, showcasing its unique iridescent black feathers and features. The lighting is dramatic but warm, using soft highlights to define the bird's silhouette against a rustic, organic background. The image evokes a sense of rarity, health, and medicinal value within a premium agricultural context." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1cJRx7jM3YhDc5jVaiMapXbvUp8LJzdPRg6lUDoDclloL8w_tXbYJtiDeyEpJIMoOgnNrWAWcb95Du4O_StWWaJ_G373uaFrWhzscwopwzDGiLDoFA4sPRGGHn6mvkD4zfdbHChlmIQ08LGAhtRIaloD7NI7INtlWvasBma0zL2CIabsxcBwQkD5cQiKqf081KHJe8f8OJYlKONB-StZPeXuUlGhUXxlcbEXi4PDJ_9ftaS3hrnGWQTTGGQjpcoqwkS9vw1ZxMw"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h2 class="font-headline-md text-headline-md text-primary">Kadaknath</h2>
+<p class="font-label-bilingual text-label-bilingual text-secondary uppercase tracking-wider">கடக்நாத் (கருங்கோழி)</p>
+</div>
+<span class="bg-tertiary/10 text-tertiary px-3 py-1 rounded-full text-xs font-bold">Medicinal</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                        Famous for its black meat and immense medicinal properties. High in protein and low in fat, perfect for health-conscious consumers.
+                        <span class="block mt-2 font-medium">கருப்பு இறைச்சி மற்றும் மருத்துவ குணங்களுக்காகப் பெயர் பெற்றது. புரதம் அதிகம் மற்றும் கொழுப்பு குறைவு.</span>
+</p>
+<div class="space-y-3 mb-8">
+<div class="flex items-center gap-3 text-on-surface">
+<span class="material-symbols-outlined text-primary" data-icon="health_and_safety">health_and_safety</span>
+<span class="text-sm font-semibold">Rich in Melanin &amp; Iron</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface">
+<span class="material-symbols-outlined text-primary" data-icon="fitness_center">fitness_center</span>
+<span class="text-sm font-semibold">Low Cholesterol content</span>
+</div>
+</div>
+<a class="w-full py-4 bg-secondary-container text-on-secondary-container font-bold rounded-lg flex items-center justify-center gap-2 hover:bg-secondary transition-colors group-hover:shadow-lg" href="https://wa.me/919XXXXX">
+<span class="material-symbols-outlined" data-icon="chat" data-weight="fill" style="font-variation-settings: 'FILL' 1;">chat</span>
+                        WhatsApp Enquiry / வாட்ஸ்அப் விசாரணை
+                    </a>
+</div>
+</div>
+<!-- Breed Card 3: Naattu Kozhi -->
+<div class="group bg-surface-container-low rounded-xl overflow-hidden shadow-[0px_4px_24px_rgba(45,90,39,0.08)] transition-all hover:-translate-y-1">
+<div class="h-64 overflow-hidden">
+<img alt="Country Chicken Naattu Kozhi" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A vibrant, sunny photograph of traditional Country Chickens (Naattu Kozhi) roaming freely in an open green pasture. The lighting is golden-hour soft, highlighting the multi-colored feathers and active nature of the birds. The background is a lush, blurred farm landscape, conveying an authentic, traditional breeding environment that is grounded and reliable." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBABrmw7K26xFhCy0U8Cxthl4mCCUTepTcP_fvCMMa4TVTO-XW2c43b-cfvOC7FygZH_WJGD6NYBYJozrvz079FgPwZlsAtHoDnix42AhwxiCv5kPFGweyv9I0AB9gN5auOmkprotHK9EDKDugAHivl9V3L7PQ5GJGxs53h35LcokhEukgnlJIqhD8ZNXtsveNP2OE5ugKcUh0QsY6dxQIQvAx8vv08J1iKbEXpVPbJyz3DzbeyFx2I4Pvu2nYKn7yYtSTahghCvg"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h2 class="font-headline-md text-headline-md text-primary">Country Chicken</h2>
+<p class="font-label-bilingual text-label-bilingual text-secondary uppercase tracking-wider">நாட்டுக்கோழி</p>
+</div>
+<span class="bg-secondary/10 text-secondary px-3 py-1 rounded-full text-xs font-bold">Traditional</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                        Authentic taste from traditional free-range breeding. Known for its strong immunity and cultural culinary significance.
+                        <span class="block mt-2 font-medium">பாரம்பரிய முறையில் வளர்க்கப்படும் உண்மையான சுவை. நோய் எதிர்ப்பு சக்தி கொண்டது.</span>
+</p>
+<div class="space-y-3 mb-8">
+<div class="flex items-center gap-3 text-on-surface">
+<span class="material-symbols-outlined text-primary" data-icon="restaurant">restaurant</span>
+<span class="text-sm font-semibold">Authentic Village Taste</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface">
+<span class="material-symbols-outlined text-primary" data-icon="shield">shield</span>
+<span class="text-sm font-semibold">High Disease Resistance</span>
+</div>
+</div>
+<a class="w-full py-4 bg-secondary-container text-on-secondary-container font-bold rounded-lg flex items-center justify-center gap-2 hover:bg-secondary transition-colors group-hover:shadow-lg" href="https://wa.me/919XXXXX">
+<span class="material-symbols-outlined" data-icon="chat" data-weight="fill" style="font-variation-settings: 'FILL' 1;">chat</span>
+                        WhatsApp Enquiry / வாட்ஸ்அப் விசாரணை
+                    </a>
+</div>
+</div>
+<!-- Breed Card 4: Giriraja/Vanaraja -->
+<div class="group bg-surface-container-low rounded-xl overflow-hidden shadow-[0px_4px_24px_rgba(45,90,39,0.08)] transition-all hover:-translate-y-1">
+<div class="h-64 overflow-hidden">
+<img alt="Giriraja Chicken" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="A high-quality image of colorful Giriraja/Vanaraja chickens in a backyard farming setting. The lighting is bright and cheerful, showing the birds interacting in a natural environment. The composition focuses on their robust health and varied plumage, set against a soft-focus background of a home garden or small-scale farm. The overall mood is approachable, trustworthy, and earthy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA942B1CIi937gFbA_AhJxryg47X3WDC0QmvoMrdmhK5nzHX7yQwNGq6IHOVXfUEX8Km3vMVFFjbOCgYz7cSj8Syjbk-nHibyNR5dSCbb9bQVzO0rJg5G27jvOelXUsAEHQFAEsOHZTfn9bxfaca0TSqLq12oFyX_Irv037sTekHrOYH3xOIScoCg0kDiF_kydMjnpyIbfcCECn55q-2AW5yHd4DQSSbT_QcznybGQD6O6TkzV9FDkigP_wtEMhuQZHEAugepjRxA"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<div>
+<h2 class="font-headline-md text-headline-md text-primary">Giriraja / Vanaraja</h2>
+<p class="font-label-bilingual text-label-bilingual text-secondary uppercase tracking-wider">கிரி ராஜா / வனராஜா</p>
+</div>
+<span class="bg-primary-container text-on-primary-container px-3 py-1 rounded-full text-xs font-bold">Backyard</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                        Specifically developed for backyard farming. Thrives on kitchen waste and natural scavenging with minimal maintenance.
+                        <span class="block mt-2 font-medium">வீட்டுப் புழக்கடை வளர்ப்பிற்கு ஏற்றது. குறைந்த பராமரிப்பில் சிறந்த வளர்ச்சியைத் தரும்.</span>
+</p>
+<div class="space-y-3 mb-8">
+<div class="flex items-center gap-3 text-on-surface">
+<span class="material-symbols-outlined text-primary" data-icon="home">home</span>
+<span class="text-sm font-semibold">Perfect for Home Farms</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface">
+<span class="material-symbols-outlined text-primary" data-icon="egg_alt">egg_alt</span>
+<span class="text-sm font-semibold">Dual Purpose: Meat &amp; Eggs</span>
+</div>
+</div>
+<a class="w-full py-4 bg-secondary-container text-on-secondary-container font-bold rounded-lg flex items-center justify-center gap-2 hover:bg-secondary transition-colors group-hover:shadow-lg" href="https://wa.me/919XXXXX">
+<span class="material-symbols-outlined" data-icon="chat" data-weight="fill" style="font-variation-settings: 'FILL' 1;">chat</span>
+                        WhatsApp Enquiry / வாட்ஸ்அப் விசாரணை
+                    </a>
+</div>
+</div>
+</div>
+<!-- FAQ/Info Section -->
+<section class="mt-24 bg-primary text-on-primary rounded-2xl p-8 md:p-12">
+<div class="flex flex-col md:flex-row gap-8 items-center">
+<div class="flex-1">
+<h3 class="font-headline-md text-headline-md mb-4 italic">Unsure which breed to choose? / எந்த ரகத்தைத் தேர்ந்தெடுப்பது என்று தெரியவில்லையா?</h3>
+<p class="font-body-lg text-body-lg text-white/80">
+                        Our experts can help you select the best breed based on your location, farm size, and business goals.
+                        <span class="block mt-2 text-white/90">உங்கள் இருப்பிடம் மற்றும் பண்ணை அளவைப் பொறுத்து சிறந்த ரகத்தைத் தேர்ந்தெடுக்க நாங்கள் உதவுகிறோம்.</span>
+</p>
+</div>
+<div class="flex-shrink-0">
+<button class="px-8 py-4 bg-white text-primary font-bold rounded-lg hover:bg-secondary-container hover:text-on-secondary-container transition-all">
+                        Call Our Experts / எங்களை அழைக்கவும்
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#fdfcf8] dark:bg-zinc-950 text-[#2D5A27] dark:text-[#4a8a3f] font-['Work_Sans'] text-xs leading-relaxed full-width border-t border-[#2D5A27]/10">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-8 py-12 max-w-7xl mx-auto">
+<div class="space-y-4">
+<div class="text-lg font-bold text-[#2D5A27]">SJ Chickens</div>
+<p class="text-zinc-500 dark:text-zinc-500">Address: Tirupur, Tamil Nadu / திருப்பூர், தமிழ்நாடு</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined cursor-pointer hover:text-[#FFB100]" data-icon="facebook">social_leaderboard</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-[#FFB100]" data-icon="instagram">retweet</span>
+<span class="material-symbols-outlined cursor-pointer hover:text-[#FFB100]" data-icon="call">call</span>
+</div>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold uppercase tracking-widest text-[#2D5A27]">Quick Links</h4>
+<ul class="space-y-2">
+<li><a class="text-zinc-500 dark:text-zinc-500 hover:text-[#FFB100] transition-colors" href="breeds.html">Our Breeds / கோழி ரகங்கள்</a></li>
+<li><a class="text-zinc-500 dark:text-zinc-500 hover:text-[#FFB100] transition-colors" href="index.html">Pricing / விலை விவரங்கள்</a></li>
+<li><a class="text-zinc-500 dark:text-zinc-500 hover:text-[#FFB100] transition-colors" href="bulk_orders.html">Bulk Orders / மொத்த விற்பனை</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold uppercase tracking-widest text-[#2D5A27]">Contact Info</h4>
+<ul class="space-y-2">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">mail</span> sjchickens@email.com</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">phone</span> +91 98765 43210</li>
+<li><a class="text-zinc-500 dark:text-zinc-500 hover:text-[#FFB100] transition-colors" href="#">Privacy Policy / தனியுரிமைக் கொள்கை</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-8 py-6 border-t border-[#2D5A27]/5 text-center text-zinc-400">
+            © 2024 SJ Chickens Poultry Breeding Farm, Tirupur. All rights reserved.
+        </div>
+</footer>
+<script>
+    const mobileMenuButton = document.getElementById('mobile-menu-button');
+    const closeMenuButton = document.getElementById('close-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileMenuOverlay = document.getElementById('mobile-menu-overlay');
+
+    function toggleMenu() {
+        mobileMenu.classList.toggle('translate-x-full');
+        mobileMenuOverlay.classList.toggle('hidden');
+        document.body.classList.toggle('overflow-hidden');
+    }
+
+    if (mobileMenuButton) mobileMenuButton.addEventListener('click', toggleMenu);
+    if (closeMenuButton) closeMenuButton.addEventListener('click', toggleMenu);
+    if (mobileMenuOverlay) mobileMenuOverlay.addEventListener('click', toggleMenu);
+</script>
+</body></html>

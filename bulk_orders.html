@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800&amp;family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary-container": "#6b4500",
+                        "outline": "#72796e",
+                        "on-surface": "#191c18",
+                        "on-primary-container": "#9dd090",
+                        "on-primary-fixed-variant": "#23501e",
+                        "on-secondary": "#ffffff",
+                        "secondary-fixed": "#ffddb4",
+                        "secondary-container": "#feae2c",
+                        "secondary": "#835500",
+                        "on-surface-variant": "#42493e",
+                        "on-background": "#191c18",
+                        "on-primary": "#ffffff",
+                        "background": "#f9faf2",
+                        "on-primary-fixed": "#002201",
+                        "on-error": "#ffffff",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed": "#291800",
+                        "error": "#ba1a1a",
+                        "inverse-surface": "#2e312c",
+                        "primary-fixed-dim": "#a1d494",
+                        "outline-variant": "#c2c9bb",
+                        "tertiary": "#60233e",
+                        "secondary-fixed-dim": "#ffb955",
+                        "on-tertiary-container": "#ffaac8",
+                        "surface-container-lowest": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#e7e9e1",
+                        "primary-fixed": "#bcf0ae",
+                        "tertiary-fixed-dim": "#ffb0cc",
+                        "surface-variant": "#e2e3dc",
+                        "inverse-primary": "#a1d494",
+                        "primary-container": "#2d5a27",
+                        "on-tertiary-fixed-variant": "#71314c",
+                        "surface-container-low": "#f3f4ed",
+                        "surface-container-highest": "#e2e3dc",
+                        "surface": "#f9faf2",
+                        "surface-container": "#edefe7",
+                        "surface-bright": "#f9faf2",
+                        "inverse-on-surface": "#f0f1ea",
+                        "tertiary-container": "#7c3a55",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed-variant": "#633f00",
+                        "primary": "#154212",
+                        "surface-tint": "#3b6934",
+                        "surface-dim": "#d9dbd3",
+                        "on-tertiary-fixed": "#3b0520",
+                        "tertiary-fixed": "#ffd9e4"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.8rem",
+                        "xl": "1.2rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "label-bilingual": ["Public Sans"],
+                        "body-sm": ["Public Sans"],
+                        "body-lg": ["Public Sans"],
+                        "headline-sm": ["Work Sans"],
+                        "headline-lg": ["Work Sans"],
+                        "headline-md": ["Work Sans"],
+                        "body-md": ["Public Sans"]
+                    },
+                    "fontSize": {
+                        "label-bilingual": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-sm": ["22px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "headline-lg": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 bg-[#fdfcf8] border-b border-[#2D5A27]/10 shadow-sm shadow-[#2D5A27]/5">
+<nav class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto font-['Work_Sans'] text-sm font-medium tracking-tight">
+<div class="text-2xl font-bold text-[#2D5A27] tracking-tighter">SJ Chickens</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-zinc-600 hover:text-[#2D5A27] transition-colors" href="index.html">Home / முகப்பு</a>
+<a class="text-zinc-600 hover:text-[#2D5A27] transition-colors" href="about.html">About / எங்களைப் பற்றி</a>
+<a class="text-zinc-600 hover:text-[#2D5A27] transition-colors" href="breeds.html">Breeds / ரகங்கள்</a>
+<a class="text-[#2D5A27] border-b-2 border-[#2D5A27] pb-1 font-semibold" href="bulk_orders.html">Bulk Orders / மொத்த ஆர்டர்</a>
+<a class="text-zinc-600 hover:text-[#2D5A27] transition-colors" href="contact.html">Contact / தொடர்பு</a>
+</div>
+<div class="flex items-center gap-4">
+<span class="text-[#2D5A27] font-semibold">English | தமிழ்</span>
+<button class="md:hidden p-2 text-[#2D5A27] scale-95 active:scale-90 transition-transform duration-150" id="mobile-menu-button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+</header>
+<!-- Mobile Menu -->
+<div class="fixed inset-0 z-40 bg-black/50 hidden md:hidden" id="mobile-menu-overlay"></div>
+<div class="fixed top-0 right-0 h-full w-64 bg-white z-50 transform translate-x-full transition-transform duration-300 md:hidden" id="mobile-menu">
+<div class="flex flex-col p-6 gap-6 pt-20">
+<a class="text-zinc-600 font-medium text-lg border-b border-[#2D5A27]/10 pb-2" href="index.html">Home / முகப்பு</a>
+<a class="text-zinc-600 font-medium text-lg border-b border-[#2D5A27]/10 pb-2" href="about.html">About / எங்களைப் பற்றி</a>
+<a class="text-zinc-600 font-medium text-lg border-b border-[#2D5A27]/10 pb-2" href="breeds.html">Breeds / ரகங்கள்</a>
+<a class="text-[#2D5A27] font-semibold text-lg border-b border-[#2D5A27]/10 pb-2" href="bulk_orders.html">Bulk Orders / மொத்த ஆர்டர்</a>
+<a class="text-zinc-600 font-medium text-lg border-b border-[#2D5A27]/10 pb-2" href="contact.html">Contact / தொடர்பு</a>
+</div>
+<button class="absolute top-6 right-6 p-2 text-zinc-600" id="close-menu-button">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<main class="max-w-7xl mx-auto px-6 py-12">
+<!-- Hero Section -->
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-24">
+<div>
+<div class="inline-flex items-center px-4 py-2 bg-primary-container/10 text-primary rounded-full mb-6">
+<span class="text-label-bilingual font-label-bilingual">B2B PARTNERSHIPS / வணிக கூட்டாண்மை</span>
+</div>
+<h1 class="text-headline-lg font-headline-lg text-primary mb-4 leading-tight">
+                    Wholesale Poultry Supply <br/>
+<span class="text-secondary">மொத்த கோழி விநியோகம்</span>
+</h1>
+<p class="text-body-lg font-body-lg text-on-surface-variant mb-8">
+                    Partner with SJ Chickens for high-quality, farm-fresh poultry. We supply premium breeds to hotels, restaurants, and distributors across Tamil Nadu with unmatched reliability.
+                </p>
+<div class="flex flex-wrap gap-4">
+<a class="bg-primary text-on-primary px-8 py-4 rounded-lg font-bold shadow-lg shadow-primary/20 hover:opacity-90 transition-all flex items-center gap-2" href="#order-form">
+<span>Enquire Now / இப்போதே விசாரிக்கவும்</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="relative rounded-xl overflow-hidden shadow-2xl h-[400px] lg:h-[500px]">
+<img class="w-full h-full object-cover" data-alt="A professional high-angle photograph of a pristine, modern poultry farm facility in the golden hour light. The scene showcases healthy, well-maintained poultry in a clean, organic environment, reflecting SJ Chickens' commitment to quality. The warm sunlight filters through the open-air structure, creating a serene, natural atmosphere with deep green and earthy wood tones consistent with the brand's tactile identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMR5e_nigIb8s6zAIqbq3HGvlUit0fxf2vb2uMTfqaXy9oiz9htWC0C12UmrKItVrQiITwqkEqxP0UUVDfOBD0sIoNUdRUzA2p2Wb8uBs4NQR5oOGtLDGZWlvCDb6lJ5tG39Gkt1XYHaswilSHgpzODKK0oqRsFK_fiXuYjjfugXaMp3TGl-W7cYwnulvrDtATXQR-mNIOHjX_VBxIqu0K42xLHodBCOsuBeWMDXU4UR5DtvXDlm9FVb6KfbTNZLVhv2OLX4j8UA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
+</div>
+</section>
+<!-- Wholesale Benefits: Bento Grid -->
+<section class="mb-24">
+<div class="text-center mb-12">
+<h2 class="text-headline-md font-headline-md text-primary">Wholesale Benefits / மொத்த விற்பனை நன்மைகள்</h2>
+<div class="h-1.5 w-24 bg-secondary-container mx-auto mt-4 rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Priority Delivery -->
+<div class="bg-surface-container p-8 rounded-xl border border-outline-variant hover:border-primary/30 transition-all group">
+<div class="w-14 h-14 bg-primary-container/10 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-primary text-3xl">local_shipping</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm mb-2">Priority Delivery</h3>
+<p class="text-label-bilingual font-label-bilingual text-secondary mb-4">முன்னுரிமை விநியோகம்</p>
+<p class="text-body-md font-body-md text-on-surface-variant">Dedicated logistics ensuring timely deliveries for your business, maintaining the freshness your customers expect.</p>
+</div>
+<!-- Competitive Pricing -->
+<div class="bg-surface-container p-8 rounded-xl border border-outline-variant hover:border-primary/30 transition-all group">
+<div class="w-14 h-14 bg-secondary-container/10 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-secondary text-3xl">payments</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm mb-2">Competitive Pricing</h3>
+<p class="text-label-bilingual font-label-bilingual text-secondary mb-4">போட்டி விலை</p>
+<p class="text-body-md font-body-md text-on-surface-variant">Optimized wholesale rates that scale with your volume, helping you maintain healthy margins for your business.</p>
+</div>
+<!-- Consistent Quality -->
+<div class="bg-surface-container p-8 rounded-xl border border-outline-variant hover:border-primary/30 transition-all group">
+<div class="w-14 h-14 bg-tertiary-container/10 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-tertiary text-3xl">verified</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm mb-2">Consistent Quality</h3>
+<p class="text-label-bilingual font-label-bilingual text-secondary mb-4">நிலையான தரம்</p>
+<p class="text-body-md font-body-md text-on-surface-variant">Strict quality control protocols from breeding to delivery, ensuring uniform standards for every order.</p>
+</div>
+</div>
+</section>
+<!-- Order Form Section -->
+<section class="bg-surface-container-low rounded-2xl overflow-hidden shadow-sm border border-outline-variant mb-24" id="order-form">
+<div class="grid grid-cols-1 lg:grid-cols-5">
+<div class="lg:col-span-2 p-8 lg:p-12 bg-primary text-on-primary">
+<h2 class="text-headline-md font-headline-md mb-6">Bulk Order Inquiry <br/> மொத்த ஆர்டர் விசாரணை</h2>
+<p class="text-body-lg mb-12 opacity-90">Fill out the form and our wholesale manager will contact you within 2 business hours with a custom quote.</p>
+<div class="space-y-8">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary-container">location_on</span>
+<div>
+<p class="font-bold">Service Areas / சேவை பகுதிகள்</p>
+<p class="text-sm opacity-80">Tirupur, Coimbatore, Erode, &amp; Salem</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary-container">support_agent</span>
+<div>
+<p class="font-bold">Wholesale Support / உதவி</p>
+<p class="text-sm opacity-80">Monday - Saturday (9 AM - 7 PM)</p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-3 p-8 lg:p-12 bg-white">
+<form class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-label-bilingual font-label-bilingual text-on-surface">Name / பெயர்</label>
+<input class="w-full px-4 py-3 rounded-lg border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="Your Full Name" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-label-bilingual font-label-bilingual text-on-surface">Business Name / நிறுவனத்தின் பெயர்</label>
+<input class="w-full px-4 py-3 rounded-lg border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="Hotel or Restaurant Name" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-label-bilingual font-label-bilingual text-on-surface">Location / இடம்</label>
+<select class="w-full px-4 py-3 rounded-lg border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all bg-white">
+<option>Select Location</option>
+<option>Tirupur / திருப்பூர்</option>
+<option>Coimbatore / கோயம்புத்தூர்</option>
+<option>Erode / ஈரோடு</option>
+<option>Salem / சேலம்</option>
+<option>Others / மற்றவை</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="text-label-bilingual font-label-bilingual text-on-surface">Phone Number / தொலைபேசி</label>
+<input class="w-full px-4 py-3 rounded-lg border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="+91 XXXXX XXXXX" type="tel"/>
+</div>
+<div class="space-y-2">
+<label class="text-label-bilingual font-label-bilingual text-on-surface">Breed Required / தேவைப்படும் ரகம்</label>
+<select class="w-full px-4 py-3 rounded-lg border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all bg-white">
+<option>Country Chicken / நாட்டுக்கோழி</option>
+<option>Aseel / பெருவிடை</option>
+<option>Kadaknath / கருங்கோழி</option>
+<option>Broiler / பிராய்லர்</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="text-label-bilingual font-label-bilingual text-on-surface">Quantity / அளவு</label>
+<input class="w-full px-4 py-3 rounded-lg border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="e.g. 100kg or 50 birds" type="text"/>
+</div>
+<div class="md:col-span-2 mt-4">
+<button class="w-full bg-secondary text-on-secondary font-bold py-4 rounded-lg shadow-lg hover:shadow-secondary/20 transition-all active:scale-[0.98]" type="submit" onclick="event.preventDefault(); alert('Inquiry submitted successfully! We will contact you soon.');">
+                                Submit Inquiry / விசாரணையை சமர்ப்பிக்கவும்
+                            </button>
+</div>
+</form>
+</div>
+</div>
+</section>
+<!-- Daily Rates Banner -->
+<section class="relative rounded-2xl bg-secondary-container p-8 lg:p-12 overflow-hidden flex flex-col md:flex-row items-center justify-between gap-8">
+<div class="relative z-10 text-center md:text-left">
+<h3 class="text-headline-md font-headline-md text-on-secondary-container mb-2">Check Daily Wholesale Rates</h3>
+<p class="text-body-lg text-on-secondary-container/80">தினசரி மொத்த விற்பனை விலையைச் சரிபார்க்கவும்</p>
+</div>
+<div class="relative z-10">
+<a class="flex items-center gap-4 bg-white text-secondary px-8 py-5 rounded-full shadow-xl hover:scale-105 transition-transform" href="tel:+919876543210">
+<div class="w-12 h-12 bg-secondary/10 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined font-variation-settings: 'FILL' 1;">call</span>
+</div>
+<div>
+<p class="text-xs font-bold uppercase tracking-widest opacity-60">Call Now / அழைக்கவும்</p>
+<p class="text-xl font-extrabold">+91 98765 43210</p>
+</div>
+</a>
+</div>
+<!-- Decorative circle -->
+<div class="absolute -right-20 -bottom-20 w-80 h-80 bg-white/10 rounded-full"></div>
+<div class="absolute -left-10 -top-10 w-40 h-40 bg-on-secondary-container/5 rounded-full"></div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#fdfcf8] border-t border-[#2D5A27]/10 font-['Work_Sans']">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-8 py-12 max-w-7xl mx-auto">
+<div class="space-y-4">
+<div class="text-lg font-bold text-[#2D5A27]">SJ Chickens</div>
+<p class="text-zinc-500 text-xs leading-relaxed">
+                    Address: Tirupur, Tamil Nadu<br/>
+                    Providing the finest poultry breeds with transparency and traditional care since 2012.
+                </p>
+</div>
+<div class="space-y-4">
+<div class="text-sm font-bold text-[#2D5A27]">Quick Links</div>
+<ul class="text-zinc-500 text-xs space-y-2">
+<li><a class="hover:text-[#FFB100] transition-colors" href="breeds.html">Our Breeds / ரகங்கள்</a></li>
+<li><a class="hover:text-[#FFB100] transition-colors" href="bulk_orders.html">Bulk Orders / மொத்த விற்பனை</a></li>
+<li><a class="hover:text-[#FFB100] transition-colors" href="contact.html">Order Tracking / டிராக் ஆர்டர்</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<div class="text-sm font-bold text-[#2D5A27]">Contact Info</div>
+<ul class="text-zinc-500 text-xs space-y-2">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">mail</span> info@sjchickens.com</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">phone</span> +91 98765 43210</li>
+<li><a class="hover:text-[#FFB100] transition-colors" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+</div>
+<div class="px-8 py-6 border-t border-[#2D5A27]/10 text-center text-zinc-500 text-xs">
+            © 2024 SJ Chickens Poultry Breeding Farm, Tirupur. All rights reserved.
+        </div>
+</footer>
+<script>
+    const mobileMenuButton = document.getElementById('mobile-menu-button');
+    const closeMenuButton = document.getElementById('close-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileMenuOverlay = document.getElementById('mobile-menu-overlay');
+
+    function toggleMenu() {
+        mobileMenu.classList.toggle('translate-x-full');
+        mobileMenuOverlay.classList.toggle('hidden');
+        document.body.classList.toggle('overflow-hidden');
+    }
+
+    if (mobileMenuButton) mobileMenuButton.addEventListener('click', toggleMenu);
+    if (closeMenuButton) closeMenuButton.addEventListener('click', toggleMenu);
+    if (mobileMenuOverlay) mobileMenuOverlay.addEventListener('click', toggleMenu);
+</script>
+</body></html>

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;500;600;700;800&amp;family=Public+Sans:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-container": "#6b4500",
+                    "outline": "#72796e",
+                    "on-surface": "#191c18",
+                    "on-primary-container": "#9dd090",
+                    "on-primary-fixed-variant": "#23501e",
+                    "on-secondary": "#ffffff",
+                    "secondary-fixed": "#ffddb4",
+                    "secondary-container": "#feae2c",
+                    "secondary": "#835500",
+                    "on-surface-variant": "#42493e",
+                    "on-background": "#191c18",
+                    "on-primary": "#ffffff",
+                    "background": "#f9faf2",
+                    "on-primary-fixed": "#002201",
+                    "on-error": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "on-secondary-fixed": "#291800",
+                    "error": "#ba1a1a",
+                    "inverse-surface": "#2e312c",
+                    "primary-fixed-dim": "#a1d494",
+                    "outline-variant": "#c2c9bb",
+                    "tertiary": "#60233e",
+                    "secondary-fixed-dim": "#ffb955",
+                    "on-tertiary-container": "#ffaac8",
+                    "surface-container-lowest": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "surface-container-high": "#e7e9e1",
+                    "primary-fixed": "#bcf0ae",
+                    "tertiary-fixed-dim": "#ffb0cc",
+                    "surface-variant": "#e2e3dc",
+                    "inverse-primary": "#a1d494",
+                    "primary-container": "#2d5a27",
+                    "on-tertiary-fixed-variant": "#71314c",
+                    "surface-container-low": "#f3f4ed",
+                    "surface-container-highest": "#e2e3dc",
+                    "surface": "#f9faf2",
+                    "surface-container": "#edefe7",
+                    "surface-bright": "#f9faf2",
+                    "inverse-on-surface": "#f0f1ea",
+                    "tertiary-container": "#7c3a55",
+                    "on-error-container": "#93000a",
+                    "on-secondary-fixed-variant": "#633f00",
+                    "primary": "#154212",
+                    "surface-tint": "#3b6934",
+                    "surface-dim": "#d9dbd3",
+                    "on-tertiary-fixed": "#3b0520",
+                    "tertiary-fixed": "#ffd9e4"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "margin-desktop": "40px",
+                    "unit": "8px",
+                    "gutter": "24px",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "label-bilingual": ["Public Sans"],
+                    "body-sm": ["Public Sans"],
+                    "body-lg": ["Public Sans"],
+                    "headline-sm": ["Work Sans"],
+                    "headline-lg": ["Work Sans"],
+                    "headline-md": ["Work Sans"],
+                    "body-md": ["Public Sans"]
+            },
+            "fontSize": {
+                    "label-bilingual": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-sm": ["22px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "headline-lg": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .bilingual-stack { display: flex; flex-direction: column; gap: 4px; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopNavBar -->
+<header class="bg-[#fdfcf8] dark:bg-zinc-950 border-b border-[#2D5A27]/10 dark:border-white/10 shadow-sm shadow-[#2D5A27]/5 sticky top-0 z-50">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-bold text-[#2D5A27] dark:text-[#4a8a3f] tracking-tighter font-['Work_Sans']">
+                SJ Chickens
+            </div>
+<nav class="hidden md:flex items-center gap-8 font-['Work_Sans'] text-sm font-medium tracking-tight">
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-[#2D5A27] transition-colors hover:bg-[#2D5A27]/5 rounded-md px-2 py-1" href="index.html">Home / முகப்பு</a>
+<a class="text-[#2D5A27] border-b-2 border-[#2D5A27] pb-1 font-semibold" href="about.html">About / எங்களைப் பற்றி</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-[#2D5A27] transition-colors hover:bg-[#2D5A27]/5 rounded-md px-2 py-1" href="breeds.html">Breeds / ரகங்கள்</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-[#2D5A27] transition-colors hover:bg-[#2D5A27]/5 rounded-md px-2 py-1" href="bulk_orders.html">Bulk Orders / மொத்த ஆர்டர்</a>
+<a class="text-zinc-600 dark:text-zinc-400 hover:text-[#2D5A27] transition-colors hover:bg-[#2D5A27]/5 rounded-md px-2 py-1" href="contact.html">Contact / தொடர்பு</a>
+</nav>
+<div class="flex items-center gap-4">
+<div class="text-[#2D5A27] font-semibold text-sm">
+                English | தமிழ்
+            </div>
+<button class="md:hidden p-2 text-[#2D5A27]" id="mobile-menu-button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Mobile Menu -->
+<div class="fixed inset-0 z-40 bg-black/50 hidden md:hidden" id="mobile-menu-overlay"></div>
+<div class="fixed top-0 right-0 h-full w-64 bg-white z-50 transform translate-x-full transition-transform duration-300 md:hidden" id="mobile-menu">
+<div class="flex flex-col p-6 gap-6 pt-20">
+<a class="text-zinc-600 font-medium text-lg border-b border-[#2D5A27]/10 pb-2" href="index.html">Home / முகப்பு</a>
+<a class="text-[#2D5A27] font-semibold text-lg border-b border-[#2D5A27]/10 pb-2" href="about.html">About / எங்களைப் பற்றி</a>
+<a class="text-zinc-600 font-medium text-lg border-b border-[#2D5A27]/10 pb-2" href="breeds.html">Breeds / ரகங்கள்</a>
+<a class="text-zinc-600 font-medium text-lg border-b border-[#2D5A27]/10 pb-2" href="bulk_orders.html">Bulk Orders / மொத்த ஆர்டர்</a>
+<a class="text-zinc-600 font-medium text-lg border-b border-[#2D5A27]/10 pb-2" href="contact.html">Contact / தொடர்பு</a>
+</div>
+<button class="absolute top-6 right-6 p-2 text-zinc-600" id="close-menu-button">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<main class="max-w-7xl mx-auto px-6 py-12 md:py-24">
+<!-- Hero Section: Story -->
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-32">
+<div class="space-y-8">
+<div class="inline-flex items-center gap-2 bg-primary-fixed text-on-primary-fixed px-4 py-1 rounded-full text-label-bilingual font-label-bilingual">
+<span class="material-symbols-outlined text-sm">history</span>
+                    Our Legacy / எமது பாரம்பரியம்
+                </div>
+<div class="bilingual-stack">
+<h1 class="font-headline-lg text-headline-lg text-primary tracking-tight">A Legacy of Quality Breeding in Tirupur.</h1>
+<h2 class="font-headline-md text-headline-md text-primary/80">திருப்பூரில் தரமான கோழி வளர்ப்பின் பாரம்பரியம்.</h2>
+</div>
+<div class="space-y-6 text-on-surface-variant font-body-lg text-body-lg">
+<p>Established in the heart of Tirupur, SJ Chickens has been the cornerstone of ethical poultry farming for generations. Our journey began with a simple vision: to provide the community with the healthiest breeds raised under the most natural conditions possible.</p>
+<p>எங்கள் பயணம் ஒரு எளிய பார்வையுடன் தொடங்கியது: சமூகத்திற்கு மிகவும் இயற்கையான சூழ்நிலையில் வளர்க்கப்படும் ஆரோக்கியமான இனங்களை வழங்குவதே எமது நோக்கம்.</p>
+</div>
+</div>
+<div class="relative group">
+<div class="absolute -inset-4 bg-primary-container/5 rounded-xl -rotate-2 transition-transform group-hover:rotate-0"></div>
+<img alt="SJ Chickens Farm" class="relative rounded-xl shadow-lg w-full aspect-[4/3] object-cover" data-alt="A lush, sprawling poultry farm landscape in Tirupur, Tamil Nadu during a golden sunset. The scene features modern, clean coop structures integrated into a natural green environment with scattered coconut trees. The lighting is warm and organic, emphasizing a serene, sustainable agricultural atmosphere with earthy tones of deep green and eggshell white." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQty5RPeK-x0I-8ijQxoFK3i8HuXcYlXZlZ3OzW0i1fWQCmyp-fP5bYkK-3mUaFfOJ9QqK2r_m7Jx4oMNsnil8ph-DdoCJPKV1-hAdySF-Q3rEntUQlm73ooICAd3uMK6b_c0HppnJyY50jsYrvJnr_s_FgUaP2o8gAV9f5bh09pRMJf9aj5AhmjqCK9CG3LuwnBkZRk5VQkXLH-_fWi11h6eVImQSd5qw6ljudUIElIgZa6m4u-FN0aQXsRc40JiVDhvozgLbVg"/>
+</div>
+</section>
+<!-- Values: Bento Grid -->
+<section class="mb-32">
+<div class="text-center mb-16 space-y-4">
+<h2 class="font-headline-lg text-headline-lg text-primary">Nature First, Customer Focused</h2>
+<h3 class="font-headline-sm text-headline-sm text-on-secondary-container">இயற்கை முதலில், வாடிக்கையாளர் மையமாக</h3>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Bio-Security -->
+<div class="bg-surface-container-low p-8 rounded-xl border border-outline-variant/30 hover:shadow-md transition-shadow">
+<div class="w-12 h-12 bg-primary-container rounded-lg flex items-center justify-center text-on-primary-container mb-6">
+<span class="material-symbols-outlined">shield</span>
+</div>
+<div class="bilingual-stack mb-4">
+<h4 class="font-headline-sm text-headline-sm text-primary">Bio-Security</h4>
+<span class="text-label-bilingual font-label-bilingual text-on-secondary-container">உயிர் பாதுகாப்பு</span>
+</div>
+<p class="text-on-surface-variant text-body-md font-body-md">Our farm maintains world-class hygiene standards to prevent diseases and ensure the safety of every bird.</p>
+</div>
+<!-- Clean Water -->
+<div class="bg-surface-container-low p-8 rounded-xl border border-outline-variant/30 hover:shadow-md transition-shadow">
+<div class="w-12 h-12 bg-secondary-container rounded-lg flex items-center justify-center text-on-secondary-container mb-6">
+<span class="material-symbols-outlined">water_drop</span>
+</div>
+<div class="bilingual-stack mb-4">
+<h4 class="font-headline-sm text-headline-sm text-primary">Clean Water</h4>
+<span class="text-label-bilingual font-label-bilingual text-on-secondary-container">சுத்தமான தண்ணீர்</span>
+</div>
+<p class="text-on-surface-variant text-body-md font-body-md">Continuous supply of purified, mineral-rich water is essential for the robust growth of our heritage breeds.</p>
+</div>
+<!-- Natural Feed -->
+<div class="bg-surface-container-low p-8 rounded-xl border border-outline-variant/30 hover:shadow-md transition-shadow">
+<div class="w-12 h-12 bg-tertiary-container rounded-lg flex items-center justify-center text-on-tertiary-container mb-6">
+<span class="material-symbols-outlined">grass</span>
+</div>
+<div class="bilingual-stack mb-4">
+<h4 class="font-headline-sm text-headline-sm text-primary">Natural Feed</h4>
+<span class="text-label-bilingual font-label-bilingual text-on-secondary-container">இயற்கை தீவனம்</span>
+</div>
+<p class="text-on-surface-variant text-body-md font-body-md">We use locally sourced, organic grains free from harmful hormones or growth accelerators.</p>
+</div>
+</div>
+</section>
+<!-- Photo Gallery: Asymmetric Layout -->
+<section class="mb-32">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+<div class="bilingual-stack">
+<h2 class="font-headline-lg text-headline-lg text-primary">Life at SJ Chickens</h2>
+<h3 class="font-headline-sm text-headline-sm text-on-secondary-container">எங்கள் பண்ணை வாழ்க்கை</h3>
+</div>
+<a class="bg-secondary text-on-secondary px-8 py-3 rounded-lg font-bold hover:shadow-lg transition-all scale-95 active:scale-90 inline-block" href="contact.html">
+                    Visit Our Farm / பண்ணையைப் பார்வையிட
+                </a>
+</div>
+<div class="grid grid-cols-12 grid-rows-2 gap-6 h-[800px]">
+<div class="col-span-12 md:col-span-8 row-span-1 relative overflow-hidden rounded-xl">
+<img alt="Feeding Process" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" data-alt="Close-up action shot of farm workers in clean, professional attire carefully distributing organic grain feed to a group of healthy, vibrant country chickens. The lighting is bright and natural, highlighting the textures of the feed and the feathers. The background shows a clean, well-ventilated farm structure with a focus on hygiene and care." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBx4T8OuwQPyQ7Qa0PZAkd4e9Lx_jv5nAJ9Dt7f6PhqdWwh2POb_LP7TTE6x-FLr_bQ-YhpuAJq8hDb50CHEy36Hf1ZmHd8SlPg4U_GLcqNTDZh3KJr4pC2s2uIsjjY4LBxB_YH_M587qE3Kvf_7XpnlbbXztsyvihkGXqeqB90mfPTR0gyyiaBBAGZf5sPBJQ26N1E1L8did_6cIhpVnewDkwfFB7RzYA3A6dokyw4azdiK5BRre_9ceEHOA5e2tIKJlK-glq2yg"/>
+<div class="absolute bottom-6 left-6 bg-white/90 backdrop-blur-sm p-4 rounded-lg">
+<p class="text-label-bilingual font-label-bilingual text-primary">Natural Feeding Process / இயற்கை உணவு முறை</p>
+</div>
+</div>
+<div class="col-span-6 md:col-span-4 row-span-1 relative overflow-hidden rounded-xl">
+<img alt="Our Founder" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" data-alt="A portrait of the farm owner standing proudly in front of a modern poultry house in Tirupur. He is wearing traditional yet professional attire, smiling warmly. The environment is clean and organized, conveying leadership and a deep commitment to animal welfare. The scene is bathed in soft, early morning light, emphasizing trust and reliability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-edz3AbMrhLYWPXWEigl027a2Fp0Tx4CJvDoTaoPZbnIGqqsVQL8eOx0enoU308WZhbac8MLCRnjVmhLKRw_KhosmW9anI76rCEqJpzzVaR5o_Soj328jm9lP36YlL2rbtxC0Fdfv87T5c91P1bqDVPEm85-jV1luM2ORr1TnKrDzFK2Qrm5h0ku8JRTy8NL-L5YBMvHkmD3rIs-zFU31S8V7Tko7Yje-MqTzHSyq15yIx9q6aIduiMieeHvSv7pagleJWG5vww"/>
+<div class="absolute bottom-6 left-6 bg-white/90 backdrop-blur-sm p-4 rounded-lg">
+<p class="text-label-bilingual font-label-bilingual text-primary">Our Leadership / தலைமை</p>
+</div>
+</div>
+<div class="col-span-6 md:col-span-4 row-span-1 relative overflow-hidden rounded-xl">
+<img alt="Farm Landscape" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" data-alt="A wide-angle landscape view of the SJ Chickens breeding facility at dawn. The facility is surrounded by lush Tamil Nadu greenery and clear blue skies. The architecture of the poultry houses is modern and eco-friendly. The overall mood is peaceful and prosperous, showcasing the grand scale and natural integration of the breeding farm." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxNcKmHpzZFEjKIgPSHB0J5urIG_eA4lAPqL9I239s4HWLg19OfWQspYByNrUoJuFGB5Ww9pMsa65mvnBsb35XVRt8c04NgOPkanK54WOc1rZ-Snpk1vCzN9i8BvukzZD2lATthk31JwTuY0SVLsoAgX5ZVEfwKXYskjAj6aM_16dNNmjbo9ZPlhXAMvEDCKAah6eVo7VXVmoRuoPlfFldB2EO9QQX9ZtgCgYZwUc9d6yLwF3RDMhdgcct0jm5H2841H5r4nYaCg"/>
+<div class="absolute bottom-6 left-6 bg-white/90 backdrop-blur-sm p-4 rounded-lg">
+<p class="text-label-bilingual font-label-bilingual text-primary">Farm Landscape / பண்ணை நிலப்பரப்பு</p>
+</div>
+</div>
+<div class="col-span-12 md:col-span-8 row-span-1 relative overflow-hidden rounded-xl">
+<img alt="Quality Breeding" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" data-alt="A high-resolution shot of premium breed chicks huddling together in a temperature-controlled, clean environment. The lighting is soft and warm, highlighting the fluffy textures of the golden-colored chicks. The setting is sterile and meticulously maintained, reflecting the farm's high standards for bio-security and early-stage chick care." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0B7JCvtB-DpQ6fp2Efk0lu2Fd50HmwmQqS5lfjkaLizniKOe6lv-oZqLZyKdltI10lBG0pBdO6YWyX3fFwhi2yDjh1td-XtTm88jvRGm-Fl9pUiO_hf2i7yeOGwL5CAiT9LSvviqtCVOlVO3AnP9ERFajxaxY0UjkoFs7J1wx4JsoYuniw0D6OSp4q9TlYzSN-VWIrC9WA_2eHVX86sLueN6A1ix1G3qX_6MVoXMeoZ_LyXufMLUdWJLGQkHEQxZG3VQEwujp6g"/>
+<div class="absolute bottom-6 left-6 bg-white/90 backdrop-blur-sm p-4 rounded-lg">
+<p class="text-label-bilingual font-label-bilingual text-primary">Quality Breeding / தரமான இனப்பெருக்கம்</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#fdfcf8] dark:bg-zinc-950 border-t border-[#2D5A27]/10">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-8 py-12 max-w-7xl mx-auto font-['Work_Sans'] text-xs leading-relaxed">
+<div class="space-y-4">
+<div class="text-lg font-bold text-[#2D5A27]">SJ Chickens</div>
+<p class="text-zinc-500 dark:text-zinc-500">© 2024 SJ Chickens Poultry Breeding Farm, Tirupur. All rights reserved.</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary cursor-pointer hover:text-[#FFB100] transition-colors">social_leaderboard</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:text-[#FFB100] transition-colors">grocery</span>
+<span class="material-symbols-outlined text-primary cursor-pointer hover:text-[#FFB100] transition-colors">mail</span>
+</div>
+</div>
+<div class="space-y-4">
+<div class="font-bold text-[#2D5A27] text-sm uppercase tracking-widest">Address / முகவரி</div>
+<p class="text-zinc-500 dark:text-zinc-500">
+                    Tirupur, Tamil Nadu<br/>
+                    South India
+                </p>
+<div class="font-bold text-[#2D5A27] text-sm uppercase tracking-widest mt-6">Contact Info</div>
+<p class="text-zinc-500 dark:text-zinc-500">
+                    Phone: +91 98765 43210<br/>
+                    Email: info@sjchickens.com
+                </p>
+</div>
+<div class="space-y-4">
+<div class="font-bold text-[#2D5A27] text-sm uppercase tracking-widest">Quick Links</div>
+<ul class="space-y-2">
+<li><a class="text-zinc-500 dark:text-zinc-500 hover:text-[#FFB100] transition-colors" href="#">Privacy Policy / தனியுரிமைக் கொள்கை</a></li>
+<li><a class="text-zinc-500 dark:text-zinc-500 hover:text-[#FFB100] transition-colors" href="#">Terms of Service / சேவை விதிமுறைகள்</a></li>
+<li><a class="text-zinc-500 dark:text-zinc-500 hover:text-[#FFB100] transition-colors" href="#">Sitemap / தளவரைபடம்</a></li>
+</ul>
+</div>
+</div>
+</footer>
+<script>
+    const mobileMenuButton = document.getElementById('mobile-menu-button');
+    const closeMenuButton = document.getElementById('close-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileMenuOverlay = document.getElementById('mobile-menu-overlay');
+
+    function toggleMenu() {
+        mobileMenu.classList.toggle('translate-x-full');
+        mobileMenuOverlay.classList.toggle('hidden');
+        document.body.classList.toggle('overflow-hidden');
+    }
+
+    if (mobileMenuButton) mobileMenuButton.addEventListener('click', toggleMenu);
+    if (closeMenuButton) closeMenuButton.addEventListener('click', toggleMenu);
+    if (mobileMenuOverlay) mobileMenuOverlay.addEventListener('click', toggleMenu);
+</script>
+</body></html>
